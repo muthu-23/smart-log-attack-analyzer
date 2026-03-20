@@ -1,0 +1,50 @@
+Mar 20 14:19:19 kali sshd-session[13767]: Failed password for root from 127.0.0.1 port 37246 ssh2
+Mar 20 14:19:20 kali sshd-session[13756]: Failed password for root from 127.0.0.1 port 37242 ssh2
+Mar 20 14:19:22 kali sshd-session[13767]: Failed password for root from 127.0.0.1 port 37246 ssh2
+Mar 20 14:19:23 kali unix_chkpwd[13855]: password check failed for user (root)
+Mar 20 14:19:23 kali sshd-session[13756]: Failed password for root from 127.0.0.1 port 37242 ssh2
+Mar 20 14:19:25 kali unix_chkpwd[13872]: password check failed for user (root)
+Mar 20 14:19:25 kali sshd-session[13767]: Failed password for root from 127.0.0.1 port 37246 ssh2
+Mar 20 14:19:26 kali unix_chkpwd[13881]: password check failed for user (root)
+Mar 20 14:19:27 kali sshd-session[13756]: Failed password for root from 127.0.0.1 port 37242 ssh2
+Mar 20 14:19:28 kali sshd-session[13767]: Failed password for root from 127.0.0.1 port 37246 ssh2
+Mar 20 14:19:28 kali unix_chkpwd[13898]: password check failed for user (root)
+Mar 20 14:19:30 kali unix_chkpwd[13907]: password check failed for user (root)
+Mar 20 14:19:30 kali sshd-session[13756]: Failed password for root from 127.0.0.1 port 37242 ssh2
+Mar 20 14:19:31 kali sshd-session[13756]: error: maximum authentication attempts exceeded for root from 127.0.0.1 port 37242 ssh2 [preauth]
+Mar 20 14:19:31 kali sshd-session[13756]: Disconnecting authenticating user root 127.0.0.1 port 37242: Too many authentication failures [preauth]
+Mar 20 14:19:31 kali sshd-session[13756]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=root
+Mar 20 14:19:31 kali sshd-session[13756]: PAM service(sshd) ignoring max retries; 6 > 3
+Mar 20 14:19:31 kali sshd-session[13924]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=root
+Mar 20 14:19:32 kali sshd-session[13767]: Failed password for root from 127.0.0.1 port 37246 ssh2
+Mar 20 14:19:33 kali sshd-session[13767]: error: maximum authentication attempts exceeded for root from 127.0.0.1 port 37246 ssh2 [preauth]
+Mar 20 14:19:33 kali sshd-session[13767]: Disconnecting authenticating user root 127.0.0.1 port 37246: Too many authentication failures [preauth]
+Mar 20 14:19:33 kali sshd-session[13767]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=root
+Mar 20 14:19:33 kali sshd-session[13767]: PAM service(sshd) ignoring max retries; 6 > 3
+Mar 20 14:19:33 kali unix_chkpwd[13945]: password check failed for user (root)
+Mar 20 14:19:33 kali sshd-session[13940]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=root
+Mar 20 14:19:33 kali sshd-session[13924]: Failed password for root from 127.0.0.1 port 52796 ssh2
+Mar 20 14:19:34 kali sshd-session[13940]: Failed password for root from 127.0.0.1 port 52810 ssh2
+Mar 20 14:19:35 kali unix_chkpwd[13954]: password check failed for user (root)
+Mar 20 14:19:36 kali sshd-session[13924]: Failed password for root from 127.0.0.1 port 52796 ssh2
+Mar 20 14:19:36 kali unix_chkpwd[13963]: password check failed for user (root)
+Mar 20 14:19:36 kali unix_chkpwd[13964]: password check failed for user (root)
+Mar 20 14:19:37 kali sshd-session[13924]: Failed password for root from 127.0.0.1 port 52796 ssh2
+Mar 20 14:19:38 kali sshd-session[13940]: Failed password for root from 127.0.0.1 port 52810 ssh2
+Mar 20 14:19:38 kali unix_chkpwd[13981]: password check failed for user (root)
+Mar 20 14:19:39 kali unix_chkpwd[13990]: password check failed for user (root)
+Mar 20 14:19:40 kali sshd-session[13924]: Failed password for root from 127.0.0.1 port 52796 ssh2
+Mar 20 14:19:41 kali unix_chkpwd[14007]: password check failed for user (root)
+Mar 20 14:19:42 kali sshd-session[13940]: Failed password for root from 127.0.0.1 port 52810 ssh2
+Mar 20 14:19:43 kali unix_chkpwd[14016]: password check failed for user (root)
+Mar 20 14:19:43 kali sshd-session[13924]: Failed password for root from 127.0.0.1 port 52796 ssh2
+Mar 20 14:19:43 kali unix_chkpwd[14025]: password check failed for user (root)
+Mar 20 14:19:44 kali sshd-session[13940]: Failed password for root from 127.0.0.1 port 52810 ssh2
+Mar 20 14:19:45 kali sshd-session[13924]: Failed password for root from 127.0.0.1 port 52796 ssh2
+Mar 20 14:19:46 kali sshd-session[13940]: Connection closed by authenticating user root 127.0.0.1 port 52810 [preauth]
+Mar 20 14:19:46 kali sshd-session[13940]: PAM 3 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=root
+Mar 20 14:19:46 kali sshd-session[13940]: PAM service(sshd) ignoring max retries; 4 > 3
+Mar 20 14:19:46 kali sshd-session[13924]: error: maximum authentication attempts exceeded for root from 127.0.0.1 port 52796 ssh2 [preauth]
+Mar 20 14:19:46 kali sshd-session[13924]: Disconnecting authenticating user root 127.0.0.1 port 52796: Too many authentication failures [preauth]
+Mar 20 14:19:46 kali sshd-session[13924]: PAM 5 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=127.0.0.1  user=root
+Mar 20 14:19:46 kali sshd-session[13924]: PAM service(sshd) ignoring max retries; 6 > 3

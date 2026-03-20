@@ -1,0 +1,11 @@
+[
+    {
+        "ip": "127.0.0.1",
+        "location": "Unknown",
+        "user": "root",
+        "failed_attempts": 19,
+        "rapid_attempts": 19,
+        "threat_score": 100,
+        "status": "BRUTE FORCE ATTEMPT (Unsuccessful)"
+    }
+]
