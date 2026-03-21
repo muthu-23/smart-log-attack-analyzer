@@ -1,4 +1,0 @@
-[HIGH] IP Address: 127.0.0.1
-Failed Attempts: 19
-Threat Score   : 100/100
-Status: No compromise detected
