@@ -1,108 +1,114 @@
-# Smart Log Attack Analyzer
+# 🔐 Smart Log Attack Analyzer
 
-## Overview
-
-Smart Log Attack Analyzer is a cybersecurity tool designed to detect and analyze authentication-based attacks such as brute force attempts and account compromises from system logs.
-
-This project simulates real-world attack scenarios using SSH logs and identifies suspicious behavior based on login patterns, frequency, and success/failure sequences.
+A lightweight and practical Python-based cybersecurity tool that detects brute force attacks and account compromise attempts by analyzing SSH authentication logs using behavior and time-based analysis.
 
 ---
 
-## Features
+## 📌 Features
 
-* Detects brute force attacks based on failed login attempts
-* Identifies account compromise (failed attempts followed by success)
-* Supports real-world SSH logs (Kali Linux - journalctl)
-* Tracks activity per IP and per user
-* Performs time-based attack detection
-* Generates threat scores based on behavior
-* Provides Geo-IP location lookup
-* Exports results to JSON report
-
----
-
-## Technologies Used
-
-* Python
-* Regular Expressions
-* System Log Analysis
-* CLI (Command Line Interface)
-* JSON Reporting
-* External API (IP Geolocation)
+* 🔐 Detects brute force attacks from repeated failed login attempts
+* 🚨 Identifies account compromise (failed attempts followed by success)
+* 👤 Tracks activity per IP address and user
+* ⏱️ Detects rapid login attempts within a configurable time window
+* 📊 Generates threat scores based on attack behavior
+* 🌍 Enriches logs with Geo-IP location data
+* 📁 Exports results into structured JSON reports
+* 🖥️ Simple and efficient CLI-based tool
 
 ---
 
-## Project Structure
+## 🛠️ Built With
+
+* Python 3
+* re (Regular Expressions for log parsing)
+* datetime (Time-based analysis)
+* json (Report generation)
+* urllib (Geo-IP API integration)
+
+---
+
+## 📂 Project Structure
 
 ```
-log_analyzer/
+smart-log-attack-analyzer/
 │
+├── .gitignore
+├── LICENSE
+├── README.md
 ├── analyzer.py
-├── real.log
-├── report.json
-└── README.md
+└── sample.log
 ```
 
 ---
 
-## How It Works
+## ⚙️ How It Works
 
-1. Reads system log file
-2. Extracts IP address, timestamp, and user
-3. Identifies failed and successful login attempts
-4. Analyzes rapid login attempts within a time window
+1. Reads SSH authentication logs from a file
+2. Extracts IP address, timestamp, and user information
+3. Tracks failed and successful login attempts
+4. Detects rapid login attempts within a defined time window
 5. Classifies activity into:
 
    * Normal
    * Suspicious
    * Brute Force Attack
    * Compromised
-6. Generates a structured report
+6. Outputs results in terminal and JSON format
 
 ---
 
-## Usage
+## 🚀 Usage
 
 ```
-python analyzer.py real.log
+python analyzer.py sample.log
 ```
 
 ---
 
-## Sample Output
+## 📊 Sample Output
 
 ```
-[HIGH] IP Address : 127.0.0.1
+========== LOG ANALYSIS REPORT ==========
+
+[HIGH] IP Address : 192.168.1.10
 Location         : Unknown
 Target User      : root
-Failed Attempts  : 19
-Rapid Attempts   : 19 in 60s window
-Threat Score     : 100/100
+Failed Attempts  : 12
+Rapid Attempts   : 10 in 60s 
+Threat Score     : 90/100
 Status           : BRUTE FORCE ATTEMPT (Unsuccessful)
+----------------------------------------
+
+[CRITICAL] IP Address : 192.168.1.15
+Location             : Unknown
+Target User          : admin
+Failed Attempts      : 5
+Rapid Attempts       : 5 in 60s 
+Threat Score         : 75/100
+Status               : COMPROMISED
+----------------------------------------
+
+========== SUMMARY ==========
+
+Total IPs Analyzed : 2
+Compromised IPs    : 1
+JSON Report Saved  : report.json
+
+========================================
 ```
 
 ---
 
-## Real-World Simulation
-
-Attack simulation was performed using Hydra on a local SSH server. Logs were collected using:
-
-```
-journalctl -u ssh
-```
-
----
-
-## Future Improvements
+## 📈 Future Improvements
 
 * Real-time log monitoring
-* Web dashboard for visualization
-* Support for multiple log formats
+* Web-based dashboard visualization
 * Machine learning-based anomaly detection
+* Support for multiple log formats
 
 ---
 
-## Author
+## 👨‍💻 Author
 
-Muthusamy T
+**Muthusamy T**
 Cybersecurity Student | Python | Security Tools
