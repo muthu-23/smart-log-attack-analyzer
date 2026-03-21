@@ -108,7 +108,23 @@ JSON Report Saved  : report.json
 
 ---
 
-## 👨‍💻 Author
+## 🧑‍💻 Author
 
-**Muthusamy T**
-Cybersecurity Student | Python | Security Tools
+Muthusamy T
+
+B.Sc Cybersecurity Student
+
+Vels University, Chennai
+
+GitHub: [muthu-23]
+
+---
+
+## 🤝 Contributions
+
+Contributions, suggestions, or improvements are welcome. Please open an issue or submit a pull request.
+
+---
+
+## ⭐ Star This Repository
+If you found this helpful or educational, consider giving it a ⭐ to support this project and share with others!
